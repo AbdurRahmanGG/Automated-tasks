@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppiumAUT>
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="Weight Gurus" label="Weight Gurus" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="" processId="3508" bundleId="com.gurus.weight">
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits=""/>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="1" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" name="landing_screen_root" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="50" width="375" height="728" index="0" traits=""/>
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="1" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" name="login_screen_root" enabled="true" visible="true" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+                            <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="187" y="71" width="1" height="14" index="0" traits="Header, StaticText"/>
+                            <XCUIElementTypeButton type="XCUIElementTypeButton" name="login_close_button" label="Close" enabled="true" visible="true" accessible="true" x="16" y="66" width="24" height="24" index="1" traits="Button"/>
+                            <XCUIElementTypeButton type="XCUIElementTypeButton" name="login_help_button" label="Help" enabled="true" visible="true" accessible="true" x="335" y="66" width="24" height="24" index="2" traits="Button"/>
+                            <XCUIElementTypeScrollView type="XCUIElementTypeScrollView" enabled="true" visible="true" accessible="false" x="16" y="114" width="343" height="602" index="3" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="114" width="343" height="575" index="0" traits="">
+                                <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Welcome back!" name="login_welcome_title" label="Welcome back!" enabled="true" visible="true" accessible="true" x="97" y="245" width="181" height="34" index="0" traits="Header, StaticText"/>
+                                <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="email" name="email" label="email" enabled="true" visible="true" accessible="true" x="32" y="331" width="41" height="23" index="1" traits="StaticText"/>
+                                <XCUIElementTypeTextField type="XCUIElementTypeTextField" name="login_email_field" label="email" enabled="true" visible="true" accessible="true" x="32" y="331" width="287" height="23" index="2" placeholderValue="" traits=""/>
+                                <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="password" name="password" label="password" enabled="true" visible="true" accessible="true" x="32" y="415" width="73" height="23" index="3" traits="StaticText"/>
+                                <XCUIElementTypeSecureTextField type="XCUIElementTypeSecureTextField" name="login_password_field" label="password" enabled="true" visible="true" accessible="true" x="32" y="415" width="287" height="23" index="4" placeholderValue="" traits=""/>
+                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="login_password_field_visibility_toggle" label="password" enabled="true" visible="true" accessible="true" x="327" y="414" width="24" height="25" index="5" traits="Button"/>
+                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="login_submit_button" label="LOG IN" enabled="false" visible="true" accessible="true" x="107" y="494" width="161" height="41" index="6" traits="NotEnabled, Button"/>
+                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="login_forgot_password_button" label="FORGOT PASSWORD?" enabled="true" visible="true" accessible="true" x="114" y="564" width="147" height="20" index="7" traits="Button"/>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeScrollView>
+                            <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="by logging in, you are agreeing to our" name="by logging in, you are agreeing to our" label="by logging in, you are agreeing to our" enabled="true" visible="true" accessible="true" x="66" y="722" width="243" height="20" index="4" traits="StaticText"/>
+                            <XCUIElementTypeButton type="XCUIElementTypeButton" name="legal_terms_of_service_link" label="TERMS OF SERVICE" enabled="true" visible="true" accessible="true" x="74" y="745" width="108" height="17" index="5" traits="Button"/>
+                            <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="&amp;" name="&amp;" label="&amp;" enabled="true" visible="true" accessible="true" x="189" y="745" width="10" height="17" index="6" traits="StaticText"/>
+                            <XCUIElementTypeButton type="XCUIElementTypeButton" name="legal_privacy_policy_link" label="PRIVACY POLICY" enabled="true" visible="true" accessible="true" x="207" y="745" width="94" height="17" index="7" traits="Button"/>
+                          </XCUIElementTypeOther>
+                        </XCUIElementTypeOther>
+                      </XCUIElementTypeOther>
+                    </XCUIElementTypeOther>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="2" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits=""/>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="3" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="375" height="812" index="0" traits=""/>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+  </XCUIElementTypeApplication>
+</AppiumAUT>

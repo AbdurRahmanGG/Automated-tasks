@@ -1,0 +1,535 @@
+{
+ "app-permissions": {
+  "page_object": "settings-app-permissions.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "permission_allow_button"
+  ]
+ },
+ "app-settings": {
+  "page_object": "app-settings-general.page.ts",
+  "android_shipped": [
+   "dialog_primary_button",
+   "dialog_secondary_button",
+   "goal_weight_input",
+   "manual_entry_save_button",
+   "manual_entry_screen_root",
+   "modal_card",
+   "weight_field"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": []
+ },
+ "appsync-setup": {
+  "page_object": "appsync-scale.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "scale_setup_back_button",
+   "scale_setup_close_button",
+   "scale_setup_help_button",
+   "scale_setup_next_button"
+  ],
+  "device_verified": []
+ },
+ "baby-scale-setup": {
+  "page_object": "baby-scale.page.ts",
+  "android_shipped": [
+   "add_device_submit_button",
+   "device_setup_back_button",
+   "device_setup_close_button",
+   "device_setup_help_button",
+   "device_setup_next_button"
+  ],
+  "ios_only_needs_android": [
+   "help_modal_call_button",
+   "help_modal_email_button",
+   "help_modal_getting_started_button"
+  ],
+  "device_verified": [
+   "baby_scale_setup_screen_root"
+  ]
+ },
+ "ble-setup": {
+  "page_object": "ble.page.ts",
+  "android_shipped": [
+   "dialog_title"
+  ],
+  "ios_only_needs_android": [
+   "add_scale_submit_button",
+   "help_modal_close_button",
+   "scale_setup_back_button",
+   "scale_setup_close_button",
+   "scale_setup_help_button",
+   "scale_setup_next_button",
+   "scale_setup_profile_skip_button"
+  ],
+  "device_verified": [
+   "a6_scale_setup_screen_root",
+   "add_scale_cant_find_button",
+   "add_scale_model_number_field",
+   "add_scale_submit_button",
+   "help_modal_call_button",
+   "help_modal_close_button",
+   "help_modal_email_button",
+   "help_modal_getting_started_button",
+   "help_modal_screen_root",
+   "scale_setup_back_button",
+   "scale_setup_close_button",
+   "scale_setup_help_button",
+   "scale_setup_next_button",
+   "scale_setup_profile_gender_row"
+  ]
+ },
+ "bpm-dashboard": {
+  "page_object": "bpm.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": []
+ },
+ "bpm-setup": {
+  "page_object": "bpm-monitor.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "bpm_setup_back_button",
+   "bpm_setup_next_button"
+  ],
+  "device_verified": [
+   "add_device_cant_find_button",
+   "add_device_close_button",
+   "add_device_model_number_field",
+   "add_device_submit_button",
+   "bpm_setup_back_button",
+   "bpm_setup_close_button",
+   "bpm_setup_help_button",
+   "bpm_setup_next_button",
+   "bpm_setup_screen_root",
+   "bpm_user_slot1_button",
+   "bpm_user_slot2_button",
+   "choose_device_close_button",
+   "choose_device_screen_root"
+  ]
+ },
+ "change-password": {
+  "page_object": "",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "change_password_close_button",
+   "change_password_forgot_password_button",
+   "change_password_save_button",
+   "confirm_password_field",
+   "current_password_field",
+   "current_password_field_visibility_toggle"
+  ]
+ },
+ "dashboard": {
+  "page_object": "dashboard.page.ts",
+  "android_shipped": [
+   "baby_card"
+  ],
+  "ios_only_needs_android": [
+   "baby_metric_toggle_height",
+   "baby_metric_toggle_weight",
+   "bp_card",
+   "dashboard_back_button",
+   "dashboard_period_tab_month",
+   "dashboard_period_tab_total",
+   "dashboard_period_tab_week",
+   "dashboard_period_tab_year",
+   "weight_card"
+  ],
+  "device_verified": [
+   "baby_metric_toggle_height",
+   "baby_metric_toggle_weight",
+   "baby_percentiles_button",
+   "dashboard_back_button",
+   "dashboard_period_tab_month",
+   "dashboard_period_tab_week",
+   "empty_state_secondary_button",
+   "tab_bar_item_dash",
+   "tab_bar_item_dashboard",
+   "tab_bar_item_settings"
+  ]
+ },
+ "delete-account": {
+  "page_object": "deleteAccount.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "delete_account_cancel_button",
+   "delete_account_confirm_button",
+   "delete_account_dialog",
+   "delete_account_dialog_body",
+   "delete_account_dialog_title"
+  ]
+ },
+ "goal-settings": {
+  "page_object": "goalSettings.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "goal_lose_gain_tab",
+   "goal_maintain_tab",
+   "goal_save_button",
+   "goal_weight_input",
+   "starting_weight_input"
+  ],
+  "device_verified": []
+ },
+ "help-support": {
+  "page_object": "settings-support.page.ts",
+  "android_shipped": [
+   "settings_row_help"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "troubleshooting_clear_data_row",
+   "troubleshooting_close_button",
+   "troubleshooting_rate_app_row",
+   "troubleshooting_resync_entries_row",
+   "troubleshooting_screen_root",
+   "troubleshooting_send_app_log_row"
+  ]
+ },
+ "history": {
+  "page_object": "history.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "history_month_back_button",
+   "tab_bar_item_history"
+  ],
+  "device_verified": [
+   "entry_row",
+   "history_delete_button",
+   "history_entry_row"
+  ]
+ },
+ "integrations": {
+  "page_object": "integrations.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "integrations_request_button"
+  ],
+  "device_verified": [
+   "title_bar"
+  ]
+ },
+ "landing": {
+  "page_object": "landing.page.ts",
+  "android_shipped": [
+   "landing_log_in_to_existing_account_button"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "landing_create_new_account_button",
+   "landing_log_in_button",
+   "landing_logo",
+   "landing_screen_root",
+   "landing_sign_up_button",
+   "landing_version_label"
+  ]
+ },
+ "login": {
+  "page_object": "login.page.ts",
+  "android_shipped": [
+   "dialog_secondary_button",
+   "dialog_title",
+   "login_forgot_password_button"
+  ],
+  "ios_only_needs_android": [
+   "graph_scroll_hint_close_button",
+   "graph_scroll_hint_confirm_button",
+   "login_email_field",
+   "login_password_field",
+   "login_submit_button"
+  ],
+  "device_verified": [
+   "graph_scroll_hint_close_button",
+   "graph_scroll_hint_confirm_button",
+   "graph_scroll_hint_modal_root",
+   "login_close_button",
+   "login_email_field",
+   "login_forgot_password_button",
+   "login_help_button",
+   "login_password_field",
+   "login_password_field_visibility_toggle",
+   "login_privacy_policy_link",
+   "login_screen_root",
+   "login_submit_button",
+   "login_terms_of_service_link",
+   "login_terms_text",
+   "login_welcome_title",
+   "welcome_title"
+  ]
+ },
+ "manual-entry": {
+  "page_object": "manual-entry.page.ts",
+  "android_shipped": [
+   "basal_metabolic_field",
+   "bmi_field",
+   "body_fat_field",
+   "body_water_field",
+   "bone_mass_field",
+   "heart_rate_field",
+   "metabolic_age_field",
+   "muscle_mass_field",
+   "protein_field",
+   "skeletal_muscles_field",
+   "subcutaneous_fat_field",
+   "visceral_fat_field",
+   "weight_field"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": []
+ },
+ "messages": {
+  "page_object": "settings-messages.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": []
+ },
+ "my-devices": {
+  "page_object": "my-devices.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [
+   "add_scale_submit_button"
+  ],
+  "device_verified": []
+ },
+ "my-kids": {
+  "page_object": "settings-mykids.page.ts",
+  "android_shipped": [
+   "baby_biological_sex_row",
+   "baby_birth_length_field",
+   "baby_birth_weight_field",
+   "baby_birth_weight_oz_field",
+   "baby_birthday_row",
+   "baby_name_field",
+   "baby_sex_picker_cancel_button",
+   "baby_sex_picker_save_button",
+   "dialog_title",
+   "my_kids_add_baby_button",
+   "my_kids_close_button",
+   "my_kids_edit_baby_button",
+   "my_kids_save_baby_button"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "baby_list_add_button"
+  ]
+ },
+ "r4-setup": {
+  "page_object": "r4-scale.page.ts",
+  "android_shipped": [
+   "device_setup_skip_button",
+   "dialog_primary_button",
+   "dialog_secondary_button",
+   "dialog_title",
+   "modal_card"
+  ],
+  "ios_only_needs_android": [
+   "add_scale_submit_button",
+   "help_modal_call_button",
+   "help_modal_close_button",
+   "help_modal_email_button",
+   "help_modal_getting_started_button",
+   "scale_setup_back_button",
+   "scale_setup_close_button",
+   "scale_setup_help_button",
+   "scale_setup_next_button"
+  ],
+  "device_verified": []
+ },
+ "reset-password": {
+  "page_object": "reset-password.page.ts",
+  "android_shipped": [
+   "forgot_password_cancel_button",
+   "forgot_password_email_field",
+   "forgot_password_email_field_clear_button",
+   "forgot_password_submit_button",
+   "forgot_password_title",
+   "modal_card"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "forgot_password_cancel_button",
+   "forgot_password_email_field",
+   "forgot_password_email_field_clear_button",
+   "forgot_password_submit_button",
+   "forgot_password_subtitle",
+   "forgot_password_title",
+   "modal_card",
+   "modal_container"
+  ]
+ },
+ "settings": {
+  "page_object": "settings.page.ts",
+  "android_shipped": [
+   "confirm_password_field",
+   "current_password_field",
+   "my_kids_edit_baby_button",
+   "my_kids_screen_root",
+   "new_password_field"
+  ],
+  "ios_only_needs_android": [
+   "landing_create_new_account_button",
+   "landing_log_in_to_existing_account_button",
+   "settings_row_activity_level",
+   "settings_row_biological_sex",
+   "settings_row_goal_setting",
+   "settings_row_height",
+   "settings_row_log_out",
+   "settings_row_logout_all",
+   "settings_row_switch_accounts",
+   "settings_row_weightless",
+   "tab_bar_item_settings"
+  ],
+  "device_verified": [
+   "logout_all",
+   "settings_row_activity_level",
+   "settings_row_app_permissions",
+   "settings_row_appearance",
+   "settings_row_delete_account",
+   "settings_row_goal_setting",
+   "settings_row_greater_goods",
+   "settings_row_help",
+   "settings_row_log_out",
+   "settings_row_log_out_all_accounts",
+   "settings_row_logout_all",
+   "settings_row_messages",
+   "settings_row_my_kids",
+   "settings_row_notifications",
+   "settings_row_privacy_policy",
+   "settings_row_switch_accounts",
+   "settings_row_terms_of_service",
+   "settings_row_unit_type",
+   "settings_row_user_profile",
+   "settings_row_weightless"
+  ]
+ },
+ "signup": {
+  "page_object": "signup.page.ts",
+  "android_shipped": [
+   "goal_weight_input",
+   "starting_weight_input"
+  ],
+  "ios_only_needs_android": [
+   "signup_confirm_password_field",
+   "signup_email_field",
+   "signup_email_field_clear_button",
+   "signup_finish_button",
+   "signup_first_name_field",
+   "signup_first_name_field_clear_button",
+   "signup_help_button",
+   "signup_last_name_field",
+   "signup_password_field",
+   "signup_sex_button_female",
+   "signup_sex_button_male",
+   "signup_zipcode_field",
+   "signup_zipcode_field_clear_button"
+  ],
+  "device_verified": [
+   "goal_weight_input",
+   "signup_back_button",
+   "signup_close_button",
+   "signup_confirm_password_field",
+   "signup_confirm_password_field_visibility_toggle",
+   "signup_create_account_button",
+   "signup_device_card_babyScale",
+   "signup_device_card_bpm",
+   "signup_device_card_weightScale",
+   "signup_dob_field",
+   "signup_email_field",
+   "signup_email_field_clear_button",
+   "signup_finish_button",
+   "signup_first_name_field",
+   "signup_first_name_field_clear_button",
+   "signup_goal_type_lose_gain_tab",
+   "signup_goal_type_maintain_tab",
+   "signup_goal_unit_toggle",
+   "signup_height_field",
+   "signup_height_unit_toggle",
+   "signup_help_button",
+   "signup_last_name_field",
+   "signup_last_name_field_clear_button",
+   "signup_next_button",
+   "signup_password_field",
+   "signup_password_field_visibility_toggle",
+   "signup_screen_root",
+   "signup_sex_button_female",
+   "signup_sex_button_male",
+   "signup_skip_button",
+   "signup_zipcode_field",
+   "signup_zipcode_field_clear_button",
+   "starting_weight_input"
+  ]
+ },
+ "switch-account": {
+  "page_object": "switch-account.page.ts",
+  "android_shipped": [
+   "settings_row_switch_accounts"
+  ],
+  "ios_only_needs_android": [],
+  "device_verified": [
+   "account_card_delete_button",
+   "account_card_logged_out_label",
+   "my_accounts_login_button",
+   "my_accounts_screen_root",
+   "my_accounts_signup_button"
+  ]
+ },
+ "unit-type": {
+  "page_object": "settings-unit-type.page.ts",
+  "android_shipped": [],
+  "ios_only_needs_android": [],
+  "device_verified": []
+ },
+ "user-profile": {
+  "page_object": "account-settings.page.ts",
+  "android_shipped": [
+   "change_password_close_button",
+   "change_password_forgot_password_button",
+   "change_password_save_button",
+   "confirm_password_field",
+   "current_password_field",
+   "dialog_title",
+   "new_password_field"
+  ],
+  "ios_only_needs_android": [
+   "edit_profile_birthday_field",
+   "email_field",
+   "first_name_field",
+   "last_name_field",
+   "profile_save_button",
+   "zipcode_field"
+  ],
+  "device_verified": [
+   "account_settings_add_scales_row",
+   "account_settings_change_password_row",
+   "account_settings_integrations_row",
+   "first_name_field",
+   "first_name_field_clear_button"
+  ]
+ },
+ "wifi-setup": {
+  "page_object": "wifi-scale-setup.page.ts",
+  "android_shipped": [
+   "dialog_card",
+   "dialog_primary_button",
+   "dialog_secondary_button",
+   "dialog_title",
+   "modal_container"
+  ],
+  "ios_only_needs_android": [
+   "scale_setup_back_button",
+   "scale_setup_close_button",
+   "scale_setup_next_button",
+   "scale_setup_skip_button",
+   "scale_wifi_network_field",
+   "scale_wifi_network_name"
+  ],
+  "device_verified": [
+   "bt_wifi_scale_setup_screen_root"
+  ]
+ }
+}
