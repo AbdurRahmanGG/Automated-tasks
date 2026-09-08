@@ -106,8 +106,14 @@ Two Android-specific traps to clear before dumping:
 ## Step 5 — The saved locator files
 
 Every `verify` run writes **one JSON per screen** to
-`/Users/abdurrahman/Public/Automated-tasks/Android_locators/<screen>.json`
-(override with `ANDROID_LOCATORS_DIR`; skip with `--no-save`), plus a rolled-up `_index.json`.
+`/Users/abdurrahman/GG Project/meAppTest/reports/locators/Android_locators/<screen>.json`
+(iOS: `.../reports/locators/iOS_locators/`). Override with `LOCATORS_ROOT`, or per-platform with
+`ANDROID_LOCATORS_DIR` / `IOS_LOCATORS_DIR`; skip with `--no-save`. Plus a rolled-up `_index.json`.
+
+> **Moved 2026-08-25.** These folders used to live under `Automated-tasks/`. They now sit in the
+> meAppTest repo next to the suite that consumes them. They were never git-tracked in
+> Automated-tasks, so nothing is recoverable from that history — if a capture is missing, re-run
+> the verify rather than hunting for it. Jira comments written before that date cite the old path.
 
 Each file holds every resource-id the device published on that screen:
 

@@ -26,9 +26,15 @@ PKG = os.environ.get("MEAPP_PACKAGE", "com.dmdbrands.gurus.weight")
 
 # Every verified screen is exported here as <screen>.json — one file per screen, holding
 # every resource-id the device actually published. Override with ANDROID_LOCATORS_DIR.
+# Moved 2026-08-25 out of Automated-tasks/ into the meAppTest repo, so the captures sit
+# next to the suite that consumes them. Kept env-overridable.
+LOCATORS_ROOT = os.environ.get(
+    "LOCATORS_ROOT",
+    "/Users/abdurrahman/GG Project/meAppTest/reports/locators",
+)
 LOCATORS_DIR = os.environ.get(
     "ANDROID_LOCATORS_DIR",
-    os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "Android_locators"),
+    os.path.join(LOCATORS_ROOT, "Android_locators"),
 )
 
 # A Compose testTag surfaces as a BARE resource-id (no package prefix). Anything with a
@@ -62,7 +68,7 @@ def load_catalog():
 # copy wearing an id's clothing, and a selector built on it fails exactly like a text selector.
 IOS_LOCATORS_DIR = os.environ.get(
     "IOS_LOCATORS_DIR",
-    os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "iOS_locators"),
+    os.path.join(LOCATORS_ROOT, "iOS_locators"),
 )
 IOS_INTERACTIVE = {"XCUIElementTypeButton", "XCUIElementTypeTextField",
                    "XCUIElementTypeSecureTextField", "XCUIElementTypeSwitch",
