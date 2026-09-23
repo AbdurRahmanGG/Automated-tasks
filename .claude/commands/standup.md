@@ -81,6 +81,8 @@ Build the Slack message using **mrkdwn** (not standard markdown). Rules:
   becomes `• MOB-2313 — Address PR comments User Profile: …`. Go by **what Abdur typed**, not by the
   ticket's Jira status: an unmarked ticket stays plain even if Jira shows it In Review.
 - **Never print a status label** (`In Review`, `In Progress`, `To Do`) in the message itself.
+- **Strip the case count from a Jira title.** `[Manual] iOS — Landing (2 cases, MA-R346)` becomes
+  `[Manual] iOS — Landing (MA-R346)`. The count is noise in a standup; the MA-R cycle key stays.
 - Blank line after each section label; blank line between sections. No blank lines *between*
   bullets — they belong to one list.
 - Omit Background and Pending sections entirely if none were selected
