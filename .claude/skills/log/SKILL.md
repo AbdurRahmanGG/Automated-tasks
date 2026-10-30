@@ -114,6 +114,8 @@ record; padding it with plausible-sounding activity makes it a false one.
 The audience is a manager skimming a worklog list — not an engineer reading a PR.
 
 **Rules**
+- **Today's work only.** Many tasks get a worklog every day; each one says what was done that day,
+  not the task's history. (The whole-task summary is the Done comment — Step 4a.)
 - **1–3 sentences**, or a few short lines. Longer than that is the wrong format.
 - Say **what was done**, **on what**, and **how it went**. Plain past tense.
 - Numbers are welcome and are *not* "technical" — how many test cases, which platforms, how many
@@ -146,14 +148,27 @@ Description:
   written steps describe the iOS screens rather than Android — flagged those for
   review.
 Source:      notes file — ~/.claude/projects/.../discovery_mob1592_a3ble_batch3_android_blocker.md
+Transition:  In Progress → In Review → In QA → Done   (only when asked; else "none")
+Comment (whole task):
+  Automated all 66 A3 BLE scale test cases across three batches on Android and
+  iOS. 52 pass; the 14 that fail are tracked app bugs (MOB-1601, MOB-1610) or
+  steps written for the other platform, which were sent back for review. The
+  review comments were addressed and the work is merged.
+Comment source: 4 worklogs (12 Aug – today) + 9 commits on MOB-1592
 ```
 
-Always name the **Source** line so it's obvious where the wording came from and whether it's
+Always name the **Source** lines so it's obvious where the wording came from and whether it's
 trustworthy.
 
-Then ask: **"Post this worklog? (yes / edit / no)"**
+The **Comment** block appears only when the ticket will end in **Done** — it is already Done, or
+the user's message asks to move it to Done (from whatever status it is in now, e.g. In Progress).
+Otherwise show `Comment: none`. Read the current status with the `status` field in the double-log
+guard fetch below. How to write the comment: Step 4a.
 
-- `edit` → take the user's rewrite and re-preview.
+Then ask: **"Post this? (yes / edit / no)"** — one yes covers the worklog, the transition the user
+asked for, and the comment.
+
+- `edit` → take the user's rewrite (of the worklog, the comment, or both) and re-preview.
 - Never post without an explicit yes. This holds even if the user seems in a hurry — it is the one
   rule this command does not bend.
 
@@ -163,11 +178,50 @@ Then ask: **"Post this worklog? (yes / edit / no)"**
 mcp__claude_ai_Atlassian__getJiraIssue
   cloudId: greatergoods.atlassian.net
   issueIdOrKey: <ID>
-  fields: ["worklog"]
+  fields: ["worklog", "status"]
 ```
 
 If one exists, say so in the preview (`⚠ Already logged today: 2h at 11:04`) and let the user decide.
 Several tasks have been double-logged before; a one-line warning is cheap.
+
+---
+
+## Step 4a — Write the task-summary comment (Done tickets only)
+
+The worklog and the comment are **different texts**:
+
+| | Worklog description | Comment |
+|---|---|---|
+| Covers | **today only** — what was done in this session/day | the **whole task**, start to finish |
+| Built from | Step 2 sources | every worklog on the ticket + today's new one + the task's commits |
+
+**Gather:**
+
+1. **All of the ticket's worklogs** — the `worklog` field from the guard fetch above (if it reports
+   more than it returns, page through `/rest/api/3/issue/<ID>/worklog`). Keep only Abdur's, oldest
+   first, and add today's approved description at the end.
+2. **Commit messages, when the task is code work** — search every local repo/worktree for commits
+   naming the key, on all branches:
+
+   ```sh
+   for repo in "$HOME/GG Project/meAppTest" "$HOME/GG Project/meAppTest-worktrees"/* \
+               "$HOME/GG Project/meApp" "$HOME/Public/Automated-tasks"; do
+     [ -d "$repo/.git" ] || [ -f "$repo/.git" ] || continue
+     git -C "$repo" log --all --no-merges --format='%ad %s%n%b' --date=short --grep="<ID>" 2>/dev/null
+   done | awk '!seen[$0]++'
+   ```
+
+   No commits found → the task was not code work (manual testing, case review); use the worklogs
+   alone. Do not mention that commits were missing.
+
+**Write** the comment from those, in the same plain style as Step 3 (no file/class/method names,
+no jargon), as **2–5 sentences or a few short bullets**:
+- what the task delivered overall (counts, platforms, screens),
+- the result (pass/fail numbers, bugs raised with their keys, PR merged),
+- anything left open that a reader of a Done ticket must know.
+
+Summarise — do not paste the worklogs one after another, and do not list dates. **Never invent
+work**: every claim must trace to a worklog or a commit.
 
 ---
 
@@ -188,19 +242,41 @@ author is correct. No `.env` token is needed.
 To book against an earlier day, add `started` as ISO 8601, e.g.
 `started: "2026-08-05T09:00:00.000+0000"`. Omit it to book now.
 
+**Order: worklog → transition (if asked) → comment.**
+
+**Transition**, when asked: walk the chain one hop at a time from the current status — In Progress →
+In Review → In QA → Done. Before each hop, list the available transitions
+(`mcp__claude_ai_Atlassian__getTransitionsForJiraIssue`) and pick the one leading to the next status;
+from In Review the ids are `5` (Hand off to QA) then `6` (Mark as Done). Never skip a hop.
+
+**Comment**, when the ticket is Done (already, or after the transition): post the approved
+task-summary comment from Step 4a:
+
+```
+mcp__claude_ai_Atlassian__addCommentToJiraIssue
+  cloudId:        greatergoods.atlassian.net
+  issueIdOrKey:   <ID>
+  commentBody:    <the approved task-summary comment>
+  contentFormat:  "markdown"
+```
+
+If any hop of the transition fails, stop there, do not post the comment, and report the status the
+ticket was left in.
+
 Confirm with the issue key, the time, and a link:
 `Logged 4h to MOB-1592 — https://greatergoods.atlassian.net/browse/MOB-1592`
+(append `+ comment added` when one was posted)
 
 ---
 
 ## Boundaries
 
-- **Worklog only.** The note goes in the worklog's own description — do **not** also add an issue
-  comment. Only comment if explicitly asked.
+- **Worklog only — unless the ticket ends in Done.** The worklog describes today's work. When the
+  ticket is already Done, or this `/log` moves it to Done, also post a **whole-task** summary comment
+  (Step 4a) — never a copy of the worklog. For any other status, do **not** comment unless
+  explicitly asked.
 - **Do not transition the ticket, and do not offer to.** If the user's message asks for it
-  (`/log 2h MOB-1592 and move it to done`), do it after the worklog, following the workflow chain
-  with no skipping: In Progress → In Review → In QA → Done. Reaching Done from In Review is two
-  hops: transition `5` (Hand off to QA), then transition `6` (Mark as Done). Otherwise the ticket's
-  status is not this command's business.
+  (`/log 2h MOB-1592 and move it to done`), do it after the worklog, hop by hop (Step 5).
+  Otherwise the ticket's status is not this command's business.
 - **No @mentions.** Plain markdown is enough. (Real @mention tags would require ADF — not used here.)
 - **One issue per invocation.** For several tickets, run `/log` several times.
