@@ -3,3 +3,4 @@
 .pr_comments_state.json
 .pr_comments_state.json.lock
 pr_comments.log
+pr_notify.log
